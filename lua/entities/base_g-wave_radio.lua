@@ -252,7 +252,7 @@ if SERVER then
             return
         end
 
-        self:SetRadioCreator( ply )
+        self:SetRadioCreator( ply:SteamID64() )
         ply:AddCount( "g-wave_radios", self )
     end
 
